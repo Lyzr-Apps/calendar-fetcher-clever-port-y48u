@@ -1,0 +1,56 @@
+{
+  "agent_name": "Calendar Assistant Agent",
+  "agent_id": "69a048c6a7eeb888f0f5717c",
+  "description": "Connects to Google Calendar to fetch, list, and search events. Responds to natural language queries about the user's schedule, returning structured event details including title, time, location, attendees, and description.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "events": [
+      {
+        "title": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "location": "string",
+        "attendees": [
+          "string"
+        ],
+        "description": "string",
+        "meeting_link": "string"
+      }
+    ],
+    "event_count": "number",
+    "free_slots": [
+      {
+        "start": "string",
+        "end": "string"
+      }
+    ],
+    "message": "string"
+  },
+  "example_response": {
+    "summary": "A brief summary of the calendar query results",
+    "events": [
+      {
+        "title": "Event title",
+        "start_time": "Event start time in readable format",
+        "end_time": "Event end time in readable format",
+        "location": "Event location or empty string",
+        "attendees": [
+          "sample string"
+        ],
+        "description": "Event description or empty string",
+        "meeting_link": "Video meeting link if available, or empty string"
+      }
+    ],
+    "event_count": 0,
+    "free_slots": [
+      {
+        "start": "Free slot start time",
+        "end": "Free slot end time"
+      }
+    ],
+    "message": "Conversational response message to the user"
+  }
+}

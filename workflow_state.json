@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "calendar_assistant": {
+      "agent_id": "69a048c6a7eeb888f0f5717c",
+      "name": "Calendar Assistant Agent",
+      "type": "single"
+    }
+  }
+}

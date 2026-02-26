@@ -1,0 +1,29 @@
+{
+  "agent_name": "Calendar Assistant Agent",
+  "agent_id": "69a048c6a7eeb888f0f5717c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "summary": "string",
+    "events": [
+      {
+        "title": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "location": "string",
+        "attendees": ["string"],
+        "description": "string",
+        "meeting_link": "string"
+      }
+    ],
+    "event_count": "integer",
+    "free_slots": [
+      {
+        "start": "string",
+        "end": "string"
+      }
+    ],
+    "message": "string"
+  }
+}
